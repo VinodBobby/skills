@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review Python snippets and changed Python code, diffs, branches, pull requests, and working trees for actionable correctness, security, and regression issues against the request and repository conventions. Also review changed TypeScript, JavaScript, and Rust code. Use python-library-review for whole-package health or release-readiness audits.
+description: Review Python and Rust snippets, changed code, diffs, branches, pull requests, and working trees for actionable correctness, security, and regression issues against the request and repository conventions. For JavaScript, TypeScript, React, Next.js, or Angular reviews, use javascript-typescript-code-review. Use python-library-review for whole-package health or release-readiness audits.
 ---
 
 # Purpose
@@ -19,9 +19,10 @@ Inspect the full diff and enough surrounding code to follow inputs, callers, out
 
 When an originating issue, ticket, or specification is available, compare the change with it: requirements that are missing or only partly met, behavior that was not requested, and acceptance criteria without a matching test. Report spec gaps as findings with the requirement quoted; skip this check when no spec exists. Inspect relevant tests and project configuration when they clarify expected behavior. Focus on issues the change introduces; skip unrelated pre-existing problems.
 
+For JavaScript and TypeScript, including React, Next.js, and Angular, use [javascript-typescript-code-review](../javascript-typescript-code-review/SKILL.md) for the dedicated runtime and framework review checks.
+
 Apply language-specific checks where they matter:
 
-- **TypeScript and JavaScript:** check boundary validation, null and undefined handling, type narrowing, coercion, async error paths, unhandled promises, shared mutation, serialization, and module or runtime compatibility.
 - **Python:** distinguish required dictionary keys from optional keys and falsey values; use direct indexing or explicit boundary validation only when the contract requires a key, and reserve `.get()` for optional values with safe defaults. Check mutable defaults and class state, broad or swallowed exceptions, resource cleanup, async boundaries, and subprocess or path handling. When operator dunders change, check unsupported operands against `NotImplemented`/reflected dispatch and check augmented-assignment return behavior against the type's contract. Check for ignored side-effect list comprehensions and overly complex comprehensions; prefer loops or simpler expressions when they make intent clearer, but report unused allocation only when its performance cost is concrete. Consider inline imports, retaining them when they intentionally defer optional or heavy dependencies or avoid cycles; report them only when they hide a real dependency/import-order problem, create material import-time cost, or violate project policy. Treat explanatory comments and `else` blocks after `return`, `break`, or `continue` as style unless they obscure behavior or conflict with repository conventions. For package changes, inspect public API compatibility and supported Python versions.
 - **Rust:** check error propagation, panic paths such as `unwrap` on fallible input, ownership and lifetime assumptions, `unsafe` invariants, concurrency and lock behavior, feature flags, and trait or type constraints.
 - **Across languages:** check API compatibility, authorization and validation boundaries, resource limits, concurrency, and failure recovery when relevant to the diff.

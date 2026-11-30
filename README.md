@@ -49,6 +49,7 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 ## Skills
 
 - [Product UI](skills/product-ui/SKILL.md): design and implement polished, responsive interfaces with complete interaction states and accessible defaults.
+- [React Application Engineering](skills/react-application-engineering/SKILL.md): build React and Next.js application behavior with project-native state, data flow, async handling, and verification.
 - [Figma Design](skills/figma-design/SKILL.md) *(optional)*: create or revise product screens in Figma using its available design system and integration.
 - [Diagram Design](skills/diagram-design/SKILL.md): create evidence-based flowcharts, architecture diagrams, sequences, state machines, and data models.
 - [Document Editing](skills/document-editing/SKILL.md) *(optional)*: revise reports and office documents while preserving meaning and structure.
@@ -64,7 +65,8 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 - [Codebase Design](skills/codebase-design/SKILL.md): shape module responsibilities and interfaces for structural changes in existing codebases.
 - [REA Reverse Engineering](skills/rea-reverse-engineering/SKILL.md): inspect packaged or running software with REA and report feature behavior with evidence.
 - [ML/AI Architecture](skills/ml-ai-architecture/SKILL.md): design ML/AI systems, including model lifecycle, RAG, graph/vector retrieval, and image/video pipelines.
-- [Code Review](skills/code-review/SKILL.md): review TypeScript, JavaScript, Python, and Rust changes for actionable defects and spec gaps.
+- [Code Review](skills/code-review/SKILL.md): review Python and Rust changes for actionable defects and spec gaps.
+- [JavaScript and TypeScript Code Review](skills/javascript-typescript-code-review/SKILL.md): review JavaScript/TypeScript, React, Next.js, and Angular diffs for runtime, framework, security, and regression defects.
 - [Python Library Review](skills/python-library-review/SKILL.md): audit a Python package's overall health and release readiness using its own configuration and support policy.
 - [Media Platforms Code Review](skills/media-platforms-code-review/SKILL.md): apply Ads Analytics and Voltron review anchors, including FRE integration contracts.
 - [Equity Research](skills/equity-research/SKILL.md): scan public stocks and investigate companies with sourced facts and explicit assumptions.
@@ -84,6 +86,10 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 - [PR review follow-up](skills/gh-address-comments/SKILL.md): inspect and address review feedback.
 - [GitHub Actions CI](skills/gh-fix-ci/SKILL.md): inspect failed Actions checks and logs, then fix the observed cause when requested.
 - [Publish to GitHub](skills/yeet/SKILL.md): commit, push, and open a PR when the user explicitly requests it.
+
+## Research notes
+
+- [STORM analysis: Addy Osmani agent-skills](docs/storm-analysis-addy-agent-skills.md): compare the upstream workflows with this repo and document the adaptations and evidence gaps.
 
 ## Subagents
 
