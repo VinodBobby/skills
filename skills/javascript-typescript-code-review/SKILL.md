@@ -1,6 +1,6 @@
 ---
 name: javascript-typescript-code-review
-description: Review JavaScript and TypeScript changes, including React, Next.js, and Angular applications, for introduced correctness, security, runtime, accessibility, and regression defects. Use for diffs, pull requests, branches, and working trees; use code-review for Python or Rust review and python-library-review for whole-package Python audits.
+description: Review JavaScript and TypeScript changes, including React, Next.js, and Angular applications, for introduced correctness, security, runtime, accessibility, and regression defects. Use for diffs, pull requests, branches, and working trees; use dotnet-design-review for .NET/C# and code-review for Python or Rust; use python-library-review for whole-package Python audits.
 ---
 
 # JavaScript and TypeScript Code Review

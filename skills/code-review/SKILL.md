@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review Python and Rust snippets, changed code, diffs, branches, pull requests, and working trees for actionable correctness, security, and regression issues against the request and repository conventions. For JavaScript, TypeScript, React, Next.js, or Angular reviews, use javascript-typescript-code-review. Use python-library-review for whole-package health or release-readiness audits.
+description: Review Python and Rust snippets, changed code, diffs, branches, pull requests, and working trees for actionable correctness, security, and regression issues against the request and repository conventions. For .NET/C# reviews, use dotnet-design-review; for JavaScript, TypeScript, React, Next.js, or Angular reviews, use javascript-typescript-code-review. Use python-library-review for whole-package health or release-readiness audits.
 ---
 
 # Purpose
@@ -20,6 +20,8 @@ Inspect the full diff and enough surrounding code to follow inputs, callers, out
 When an originating issue, ticket, or specification is available, compare the change with it: requirements that are missing or only partly met, behavior that was not requested, and acceptance criteria without a matching test. Report spec gaps as findings with the requirement quoted; skip this check when no spec exists. Inspect relevant tests and project configuration when they clarify expected behavior. Focus on issues the change introduces; skip unrelated pre-existing problems.
 
 For JavaScript and TypeScript, including React, Next.js, and Angular, use [javascript-typescript-code-review](../javascript-typescript-code-review/SKILL.md) for the dedicated runtime and framework review checks.
+
+For C# and .NET, including ASP.NET Core, use [dotnet-design-review](../dotnet-design-review/SKILL.md) for the dedicated language, framework, and design checks.
 
 Apply language-specific checks where they matter:
 

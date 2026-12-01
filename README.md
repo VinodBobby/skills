@@ -67,6 +67,7 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 - [ML/AI Architecture](skills/ml-ai-architecture/SKILL.md): design ML/AI systems, including model lifecycle, RAG, graph/vector retrieval, and image/video pipelines.
 - [Code Review](skills/code-review/SKILL.md): review Python and Rust changes for actionable defects and spec gaps.
 - [JavaScript and TypeScript Code Review](skills/javascript-typescript-code-review/SKILL.md): review JavaScript/TypeScript, React, Next.js, and Angular diffs for runtime, framework, security, and regression defects.
+- [.NET Design and Review](skills/dotnet-design-review/SKILL.md): design, implement, refactor, and review C#/.NET and ASP.NET Core code using project conventions and evidence-based findings.
 - [Python Library Review](skills/python-library-review/SKILL.md): audit a Python package's overall health and release readiness using its own configuration and support policy.
 - [Media Platforms Code Review](skills/media-platforms-code-review/SKILL.md): apply Ads Analytics and Voltron review anchors, including FRE integration contracts.
 - [Equity Research](skills/equity-research/SKILL.md): scan public stocks and investigate companies with sourced facts and explicit assumptions.
@@ -90,6 +91,7 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 ## Research notes
 
 - [STORM analysis: Addy Osmani agent-skills](docs/storm-analysis-addy-agent-skills.md): compare the upstream workflows with this repo and document the adaptations and evidence gaps.
+- [STORM analysis: .NET design and review](docs/storm-analysis-dotnet-design-review.md): compare .NET skill patterns and explain the design, review, and portability decisions.
 
 ## Subagents
 
