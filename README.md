@@ -49,6 +49,7 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 ## Skills
 
 - [Product UI](skills/product-ui/SKILL.md): design and implement polished, responsive interfaces with complete interaction states and accessible defaults.
+- [Frontend Design Taste](skills/frontend-design-taste/SKILL.md): shape a distinctive visual direction for company sites and polished web interfaces; complements Product UI.
 - [React Application Engineering](skills/react-application-engineering/SKILL.md): build React and Next.js application behavior with project-native state, data flow, async handling, and verification.
 - [Figma Design](skills/figma-design/SKILL.md) *(optional)*: create or revise product screens in Figma using its available design system and integration.
 - [Diagram Design](skills/diagram-design/SKILL.md): create evidence-based flowcharts, architecture diagrams, sequences, state machines, and data models.
@@ -92,6 +93,7 @@ Use [the skill template](templates/skill/SKILL.md) as a starting point. Keep eac
 
 - [STORM analysis: Addy Osmani agent-skills](docs/storm-analysis-addy-agent-skills.md): compare the upstream workflows with this repo and document the adaptations and evidence gaps.
 - [STORM analysis: .NET design and review](docs/storm-analysis-dotnet-design-review.md): compare .NET skill patterns and explain the design, review, and portability decisions.
+- [STORM analysis: Taste Skill](docs/storm-analysis-taste-skill.md): compare Taste with Product UI and record the scoped art-direction adaptation.
 
 ## Subagents
 
